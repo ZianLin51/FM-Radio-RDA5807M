@@ -1,3 +1,5 @@
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 # ESP32 FM Radio
 
 A portable FM radio project based on **ESP32** and **RDA5807M**, featuring an **OLED display**, **speaker/headphone output**, and **Li-ion battery power management**.

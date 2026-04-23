@@ -48,12 +48,12 @@ This project is divided into the following functional blocks:
 
 - FM tuning
 - Volume adjustment
-- OLED display output
+- OLED display output - Testing
 - Speaker output
 - Headphone output
 - Headphone detection
-- Battery charging
-- Battery voltage reading
+- Battery charging - Testing
+- Battery voltage reading - Testing
 
 ## Repository Structure
 
